@@ -36,9 +36,10 @@ int main(){
              y = (Haut - haut_des)/2 ;  
              vide = Larg*Haut-larg_des*haut_des ; 
              vH = haut_des ;
-             vL = larg_des;           
-             cout<<"FIXE "<<x<<" "<<y<<" "<<vL<<" "<<vH<<" "<<vide<<"\n";
+             vL = larg_des;    
              if(vide<0) vide = 0 ;
+             cout<<"FIXE "<<x<<" "<<y<<" "<<vL<<" "<<vH<<" "<<vide<<"\n";
+           
          total_vide+= vide ;                                                                                                                                                  
         }
         
