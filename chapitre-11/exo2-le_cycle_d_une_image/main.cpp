@@ -39,6 +39,7 @@ int main(){
         }
         
     }
+    perd += attente ;
     cout<<"IMAGES "<<img<<"\n";
     cout<<"PERDUS "<<perd<<"\n";
     return 0 ;
