@@ -9,7 +9,7 @@ int main(){
     for(int i = 0 ; i< n ; i++){
         int x , y ;
         cin>> x >> y ;
-        if(x>=0 && x< larg-1 && y>=0 && y< haut-1){
+        if(x>=0 && x<= larg-1 && y>=0 && y<= haut-1){
               decal = ((y * larg + x) * n_oct);
                cout<< decal<<"\n";
                dedans += 1 ;
