@@ -1,0 +1,6 @@
+Ce qui est passe dans Regles et ce qui est reste dans Ecran :
+Dans Regles : la position, la vitesse, les rebonds, les collisions avec les briques et le score, tous en unites du monde, sans aucun pixel. Dans Ecran : le dessin et la conversion des unites du monde vers les pixels, faite au dernier moment pour afficher.
+
+
+Pourquoi une regle verifiee par la machine vaut mieux qu'une convention :
+Une convention depend de la memoire et de la vigilance de chacun, et elle finit par etre violee un soir par quelqu'un de presse. Ici, la construction echoue immediatement et sans discussion des qu'un fichier des regles tente d'inclure le moteur, donc la frontiere n'a plus besoin d'etre defendue en reunion.
