@@ -38,9 +38,9 @@ int main() {
 
     int catManquantes = 4 - static_cast<int>(categories.size());
 
-    std::cout << " CATEGORIES "<< catManquantes << " \n ";
-    std::cout << " BIBLIOTHEQUES "<< biblio << " \n ";
-    std::cout << " RESSOURCES " << ressources << " \n ";
+    std::cout << "CATEGORIES "<< catManquantes << " \n ";
+    std::cout << "BIBLIOTHEQUES "<< biblio << " \n ";
+    std::cout << "RESSOURCES " << ressources << " \n ";
 
     std::cout << " VERDICT ";
     if (catManquantes > 0) std::cout << "CATEGORIES\n ";
