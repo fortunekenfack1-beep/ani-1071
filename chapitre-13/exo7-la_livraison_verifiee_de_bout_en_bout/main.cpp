@@ -42,7 +42,7 @@ int main() {
     std::cout << "BIBLIOTHEQUES "<< biblio << " \n ";
     std::cout << "RESSOURCES " << ressources << " \n ";
 
-    std::cout << " VERDICT ";
+    std::cout << "VERDICT ";
     if (catManquantes > 0) std::cout << "CATEGORIES\n ";
     else if (biblio > 0) std::cout << "BIBLIOTHEQUES\n ";
     else if (ressources > 0) std::cout << "RESSOURCES\n ";
