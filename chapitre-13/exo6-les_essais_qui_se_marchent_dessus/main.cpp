@@ -23,11 +23,11 @@ int main() {
             if (resultat == "OK") okValables++;
         }
 
-        std::cout << i + 1 << "  " << instant << " "<< (valable? " VALABLE": " TROP TOT ") << "\n" ;
+        std::cout <<i + 1 << " " << instant << " "<< (valable? "VALABLE": "TROP TOT ") << "\n" ;
     }
 
     std::cout << "VALABLES "<< valables << "\n";
-    std::cout << "OK VALABLES" << okValables << "\n";
+    std::cout << "OK VALABLES " << okValables << "\n";
     std::cout << "VERDICT"<< (okValables == valables? " STABLE": " INSTABLE ") <<"\n";
 
     return 0;
