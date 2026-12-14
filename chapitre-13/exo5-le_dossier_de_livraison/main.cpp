@@ -21,7 +21,7 @@ int main() {
 
         presentes.insert(categorie);
         taille += octets;
-        if (categorie == " EXE " && release == 0) {
+        if (categorie == "EXE" && release == 0) {
             exeDebug = true;
         }
     }
@@ -30,21 +30,21 @@ int main() {
     int manquantes = 0;
     for (const auto& c:requise) {
         if (!presentes.count(c)) {
-            std::cout << " MANQUE " << c << " \n ";
+            std::cout << "MANQUE " << c << "\n";
             manquantes++;
         }
     }
 
-    std::cout << " TAILLE "<< taille << " \n ";
-    std::cout << " MANQUANTES " << manquantes << " \n ";
+    std::cout << "TAILLE "<< taille << "\n";
+    std::cout << "MANQUANTES " << manquantes << "\n";
 
-    std::cout << " VERDICT ";
+    std::cout << "VERDICT ";
     if (manquantes > 0) {
-        std::cout << " INCOMPLET\n ";
+        std::cout << "INCOMPLET\n";
     } else if (exeDebug) {
-        std::cout << " DEBUG\n ";
+        std::cout << "DEBUG\n";
     } else {
-        std::cout << " COMPLET\n ";
+        std::cout << "COMPLET\n";
     }
 
     return 0;
