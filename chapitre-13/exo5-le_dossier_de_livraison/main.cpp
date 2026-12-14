@@ -82,7 +82,7 @@ int main()
     }
 
     cout << "TAILLE " << taille << "\n";
-    cout << "MANQUANTES " << manquantes << "\n”";
+    cout << "MANQUANTES " << manquantes << "\n";
     if (manquantes > 0)
     {
         cout << "VERDICT INCOMPLET" <<"\n";
