@@ -4,7 +4,7 @@
 
 std::string joindre(const std::string& base, const std::string& relatif) {
     if (!base.empty() && base.back() == '/') return base + relatif;
-    return base + " / " + relatif;
+    return base + "/" + relatif;
 }
 
 int main() {
@@ -34,11 +34,11 @@ int main() {
         if (present) trouves++;
         if (fichiers.count(joindre(exe, relatifs))) depuisExe++;
 
-        std::cout << complet << " " << (present? " TROUVE ": " ABSENT ") << "\n ";
+        std::cout << complet << " " << (present? "TROUVE": "ABSENT") << "\n";
     }
 
-    std::cout << " TROUVES " << trouves << " \n ";
-    std::cout << "ABSENTS "<< depuisExe << " \n ";
+    std::cout << "TROUVES " << trouves << "\n";
+    std::cout << "ABSENTS "<< depuisExe << "\n";
 
     return 0;
 }
