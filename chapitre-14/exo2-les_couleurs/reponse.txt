@@ -1,0 +1,5 @@
+Ce qui change entre A et B : Les symboles utilisés pour représenter les pièces changent selon la palette choisie. Dans le scénario A, la pièce T est représentée par v et la pièce I par c. Dans le scénario B, la pièce T est représentée par 3 et la pièce I par 1. On le constate notamment à la deuxième ligne des deux sorties : ..v.. dans A et ..3.. dans B.
+
+Ce qui ne change jamais : La structure de la grille et le nombre de cases occupées restent identiques. Dans les deux scénarios, la grille contient 10 cases occupées. La ligne CASES 10 apparaît dans les deux sorties. Les cases vides restent également représentées par des points.
+
+Pourquoi la couleur n'est pas une regle : La couleur ou le symbole utilisé sert uniquement à représenter visuellement les pièces à l'écran. La grille conserve les lettres qui identifient les différentes formes. Le changement de palette modifie uniquement l'affichage et ne modifie ni les positions, ni les formes, ni le nombre de cases occupées. Cela prouve que la représentation graphique doit être indépendante de la logique du jeu.

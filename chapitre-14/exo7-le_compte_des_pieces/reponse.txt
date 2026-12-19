@@ -1,0 +1,6 @@
+Le test qui dit pas encore :
+Je crée un niveau avec une seule pièce et je place le joueur de façon qu'il ne puisse pas encore la ramasser. Après le déplacement, il doit rester une pièce. Le programme doit afficher RESTE |, puis PAS ENCORE GAGNE, car la pièce n'a pas encore été récupérée.
+Le test qui dit gagne :
+Je reprends le même niveau, mais cette fois le joueur se déplace jusqu'à la case contenant la dernière pièce. Après l'avoir ramassée, il ne reste plus aucune pièce. Le programme doit afficher RESTE AUCUNE, puis GAGNE AU PAS 1 si la pièce est ramassée au premier déplacement.
+Pourquoi le premier compte le plus :
+Il faut vérifier que le programme ne déclare pas la victoire avant que toutes les pièces soient ramassées. Une victoire annoncée trop tôt donne un résultat faux et peut faire croire que le niveau est terminé alors qu'il reste encore des pièces. Le programme doit donc enregistrer le premier déplacement où le nombre de pièces restantes devient égal à zéro, sans modifier ensuite ce premier pas gagnant.

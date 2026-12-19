@@ -1,0 +1,8 @@
+Le passage qui demande un saut precis :
+Le trou occupe les colonnes 8 a 10. Le personnage doit effectuer un saut precis pour franchir cet espace sans tomber. Le programme indique TROU 8 10 OUVERT et SAUTS PRECIS 1.
+
+Ce que le verificateur ne voit pas :
+Le verificateur ne peut pas garantir que le niveau est amusant, que tous les obstacles sont accessibles ou que les commandes sont faciles a utiliser. Il verifie uniquement les conditions definies dans le programme.
+
+Pourquoi un niveau se teste :
+Un niveau doit etre teste pour detecter les erreurs, verifier que les obstacles sont franchissables et s'assurer que le joueur peut progresser normalement. Les tests permettent d'ameliorer la qualite et la jouabilite du niveau.

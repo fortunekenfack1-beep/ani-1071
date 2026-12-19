@@ -1,0 +1,11 @@
+4 3
+....
+.I..
+..O.
+I i
+O o
+T t
+S s
+Z z
+J j
+L l
