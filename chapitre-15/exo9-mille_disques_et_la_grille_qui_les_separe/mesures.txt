@@ -1,0 +1,5 @@
+disques : 100, naif tests : 4950, grille tests : 1, naif us : 164, grille us : 743
+disques : 200, naif tests : 19900, grille tests : 2, naif us : 663, grille us : 1490
+disques : 400, naif tests : 79800, grille tests : 4, naif us : 2646, grille us : 3092
+disques : 800, naif tests : 319600, grille tests : 25, naif us : 11217, grille us : 6895
+disques : 1600, naif tests : 1279200, grille tests : 72, naif us : 60321, grille us : 25806
