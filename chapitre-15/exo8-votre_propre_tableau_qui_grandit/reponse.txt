@@ -1,0 +1,13 @@
+
+
+Mes deux mesures :
+
+Pour 10 000 insertions, la règle du doublement effectue 14 agrandissements et 16 383 recopies. La règle du pas de dix effectue 1 000 agrandissements et 4 996 000 recopies. Le doublement est donc beaucoup plus économique en termes de recopies.
+
+Le calcul qui explique l'ecart :
+
+Avec le doublement, les capacités successives avant chaque agrandissement sont 1, 2, 4, 8, ..., 8192. Le nombre total de recopies est donc la somme 1 + 2 + 4 + ... + 8192 = 2^14 - 1 = 16 383. Avec le pas de dix, les capacités recopiées sont 1, 11, 21, ..., 9991. Il y a 1 000 termes. La somme vaut 1000 × (1 + 9991) / 2 = 4 996 000. Le pas de dix recopie donc beaucoup plus d'éléments parce qu'il agrandit le tableau trop souvent.
+
+Ce que la regle des trois m'a evite :
+
+La règle des trois m'a évité les problèmes de gestion de mémoire liés à la copie d'un objet qui possède un tableau dynamique. Sans constructeur de copie, une copie pourrait partager le même pointeur que l'objet original. Sans opérateur d'affectation adapté, l'affectation pourrait provoquer une fuite mémoire ou une mauvaise gestion des données. Sans destructeur, la mémoire allouée avec new[] ne serait pas correctement libérée. Ces trois mécanismes garantissent que chaque objet possède et libère correctement sa propre mémoire.

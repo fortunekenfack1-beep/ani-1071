@@ -1,0 +1,13 @@
+
+
+Ce que j'ai enregistre :
+
+J'ai enregistré une séquence de 4 000 entrées de déplacement vers la droite. Je n'ai pas enregistré les positions successives du personnage, mais uniquement les directions à appliquer. Le rejeu utilise exactement ces mêmes entrées et le même état initial. J'ai comparé les états à chaque pas en vérifiant la position horizontale, la position verticale, la vitesse et le score.
+
+Pourquoi j'enregistre les entrees et pas les etats :
+
+Enregistrer les entrées permet de vérifier que le jeu est réellement déterministe. À partir du même état initial et des mêmes entrées, le programme doit produire les mêmes états. Si j'enregistre directement les états, je ne fais que reproduire des résultats déjà calculés : je ne vérifie pas que les règles du jeu fonctionnent correctement.
+
+Combien de pas entre la cause et le symptome :
+
+J'ai introduit une différence de vitesse de seulement 0,000000026 au pas 40. Le premier écart de position apparaît à ce même pas. J'ai choisi un seuil de visibilité numérique de 0,0001. L'écart atteint ce seuil au pas 3886. Il y a donc 3846 pas entre la première divergence et le moment où elle devient visible. Cela montre qu'une petite erreur peut se propager longtemps avant de devenir perceptible.

@@ -1,0 +1,12 @@
+
+La taille de case que j'ai choisie :
+
+J'ai choisi une taille de case de 10 unités, car chaque disque possède un rayon de 5 unités. La taille d'une case correspond donc au diamètre des disques. Avec ce choix, deux disques qui peuvent entrer en collision se trouvent nécessairement dans la même case ou dans deux cases voisines. Il suffit donc de vérifier les neuf cases autour de chaque disque, en comptant sa propre case.
+
+Ce que les deux courbes montrent :
+
+La méthode naïve possède une croissance quadratique : elle teste toutes les paires de disques. Pour N disques, le nombre de tests est N × (N - 1) / 2. Lorsque le nombre de disques double, le nombre de tests est presque multiplié par quatre. La grille réduit fortement les tests en évitant de comparer les disques éloignés. Sa courbe dépend davantage de la répartition spatiale des disques et du coût de construction de la grille.
+
+Comment j'ai verifie que la grille ne manque rien :
+
+Pour chaque taille testée, j'ai exécuté les deux méthodes sur exactement les mêmes disques. La méthode naïve a testé chaque paire une seule fois. La grille a testé les disques de la même case et des huit cases voisines. J'ai comparé les ensembles de paires en collision obtenus par les deux méthodes. Les résultats doivent être strictement identiques. Si les ensembles diffèrent, cela signifie que la grille a manqué une collision ou qu'elle a produit un résultat incorrect.

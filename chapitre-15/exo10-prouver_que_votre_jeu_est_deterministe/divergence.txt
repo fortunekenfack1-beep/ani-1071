@@ -1,0 +1,3 @@
+premier pas divergent : 40
+pas ou ca se voit : 3886
+ecart au premier : 0.000000026000
