@@ -1,11 +1,12 @@
 
-
 #include <iostream>
 #include <vector>
 #include <fstream>
 #include <cmath>
 #include <iomanip>
 #include <string>
+#include <limits>
+#include <algorithm>
 
 using namespace std;
 
@@ -31,8 +32,8 @@ const int NOMBRE_PAS = 4000;
 const int PAS_PERTURBATION = 40;
 
 const double VITESSE_INITIALE = 0.01;
-const double PETITE_ERREUR = 0.000000026;
-const double SEUIL_VISIBLE = 0.0001;
+//const double PETITE_ERREUR = 0.000000026;
+const double SEUIL_VISIBLE = 1.0/30.0;
 
 // Etat initial identique pour toutes les executions
 Etat creerEtatInitial() {
@@ -42,16 +43,18 @@ Etat creerEtatInitial() {
 // Enregistrer les entrees de la partie
 vector<Entree> enregistrerEntrees() {
     vector<Entree> entrees;
-
-    for (int i = 0; i < NOMBRE_PAS; i++) {
-        Entree e;
-
-        // Le personnage avance vers la droite
-        e.direction = DROITE;
-
-        entrees.push_back(e);
-    }
-
+const Direction direction[] = {
+    DROITE , DROITE, BAS, BAS, 
+    GAUCHE, GAUCHE, HAUT, DROITE,
+    BAS,GAUCHE,HAUT,HAUT
+};
+const int nombreDirections = 12;
+for(int i= 0 ; i< NOMBRE_PAS;i++){
+    Entree e ;
+    e.direction = direction[ i % nombreDirections];
+    entrees.push_back(e) ;
+}
+   
     return entrees;
 }
 
@@ -77,6 +80,12 @@ void appliquerEntree(Etat& etat, const Entree& entree) {
 
     // Un point est gagne tous les 10 unites parcourues
     etat.score = static_cast<int>(etat.x / 10.0);
+}
+bool memeEtats(const Etat& a , const Etat& b) {
+    return a.x == b.x &&
+           a.y == b.y &&
+           a.vitesse == b.vitesse &&
+           a.score == b.score ;
 }
 
 // Creer une image PPM de la partie
@@ -138,13 +147,12 @@ void rejeuNormal(
 
         // Rejeu des memes entrees
         appliquerEntree(rejeu, entrees[i]);
-
-        double ecart = fabs(original.x - rejeu.x);
+bool identiques = memeEtats(original , rejeu) ;
 
         journal << "pas : " << i + 1
-                << ", original : " << original.x
-                << ", rejeu : " << rejeu.x
-                << ", ecart : " << ecart
+                << ", original x : " << original.x
+                << ", rejeu x : " << rejeu.x
+                << ", etats identiques : " << (identiques ? "oui" : "non")
                 << "\n";
 
         // Capturer le rejeu pendant son execution
@@ -173,7 +181,9 @@ void mesurerDivergence(
 
         // Une modification minuscule au pas 40
         if (pas == PAS_PERTURBATION) {
-            rejeu.vitesse += PETITE_ERREUR;
+            rejeu.vitesse = std::nextafter(
+            rejeu.vitesse,
+            std::numeric_limits<double> ::infinity());
         }
 
         appliquerEntree(rejeu, entrees[i]);
